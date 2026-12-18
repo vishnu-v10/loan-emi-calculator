@@ -1,0 +1,158 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(4, 20, 37);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.calculator-card {
+  width: 100%;
+  max-width: 500px;
+  background: #151d36;
+  padding: 40px;
+  border: 1px solid #303b59;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  color: #d6b45a;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.caption {
+  color: #aab4cc;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.inputs{
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.inputs label {
+  display: block;
+  margin-bottom: 8px;
+  color: #d6b45a;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.inputs input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #3b4765;
+  border-radius: 8px;
+  background: #0B1026;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.inputs input::placeholder {
+  color: #78839d;
+}
+
+.inputs input:focus {
+  border-color: #d6b45a;
+}
+
+.calculate {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #F59E0B, #D97706);
+  color: #0B1026;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.calculate:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.error-message {
+  color: #ff7777;
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.result-container {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.result-card {
+  background: #0B1026;
+  border: 1px solid #303b59;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+}
+
+.result-card p {
+  color: #aab4cc;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.result-card h2 {
+  color: #ffffff;
+  font-size: 22px;
+  overflow-wrap: anywhere;
+}
+
+.result-card.highlight {
+  border-color: #d6b45a;
+  background: #202943;
+}
+
+.result-card.highlight h2 {
+  color: #d6b45a;
+}
+
+@media (max-width: 480px) {
+  .calculator-card {
+    padding: 25px 20px;
+  }
+
+  .title {
+    font-size: 25px;
+  }
+
+  .result-card h2 {
+    font-size: 19px;
+  }
+}
